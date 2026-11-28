@@ -1,4 +1,4 @@
-
+![Profile](./IMG_2249.jpeg)
 
 - **Name:** Piyongkul Thongrujiroj
 - **Nickname:** Frame
