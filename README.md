@@ -3,13 +3,13 @@
 - **Name:** Piyongkul Thongrujiroj
 - **Nickname:** Frame
 - **Education:** Computer Science Student
-- **Aspiring Role:** `[ใส่สายงานหลัก เช่น Cybersecurity & Network Engineer / SOC Analyst]`
+- **Aspiring Role:** `[Cybersecurity & Network Engineer / SOC Analyst]`
 
 ---
 
 ### 🎯 Career Interests & Keywords
-- **Target Roles:** `[เช่น Network Engineer Intern, Cybersecurity Intern, SOC Analyst, Software Tester]`
-- **Core Focus:** `[เช่น Network Security, Threat Monitoring, Packet Analysis, Web Application Security, System Testing]`
+- **Target Roles:** `[Network Engineer Intern, Cybersecurity Intern, SOC Analyst, Software Tester]`
+- **Core Focus:** `[Network Security, Threat Monitoring, Packet Analysis, Web Application Security, System Testing]`
 
 ---
 
@@ -21,8 +21,8 @@
 ---
 
 ### 📌 Featured Projects
-- **[ชื่อโปรเจกต์ที่ 1 เช่น Net-Sentinel]** – Python network port scanner for basic network reconnaissance.
-- **[ชื่อโปรเจกต์ที่ 2 เช่น Full-Stack Web App]** – Web application built with Vue.js, Node.js, and PostgreSQL.
+- **[Net-Sentinel]** – Python network port scanner for basic network reconnaissance.
+- **[Full-Stack Web App]** – Web application built with Vue.js, Node.js, and PostgreSQL.
 
 ---
 
