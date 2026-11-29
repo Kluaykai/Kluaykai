@@ -82,3 +82,11 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </p>
+
+---
+
+### 2. Computer Security Day
+อธิบายความหมายของคำศัพท์ด้าน Security
+
+ลิงก์ส่งงาน: [Least Privilege](https://Kluaykai.github.io/Least-privilege/)
+
